@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاتي الماحي | أصل المشويات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --red: #be1e2d; --gold: #d4af37; --black: #000; --card: #111; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Cairo', sans-serif; background: var(--black); color: #fff; scroll-behavior: smooth; overflow-x: hidden; }
+
+        /* Animation */
+        .reveal { opacity: 0; transform: translateY(40px); transition: 0.8s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        nav { background: var(--black); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; border-bottom: 2px solid var(--red); }
+        .logo { font-family: 'Amiri', serif; font-size: 30px; color: var(--red); }
+        .nav-links { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; }
+        .nav-links a { color: #fff; text-decoration: none; font-size: 0.8rem; background: #222; padding: 8px 15px; border-radius: 20px; white-space: nowrap; }
+
+        /* Hero - No Blue Link */
+        .hero { 
+            height: 60vh; 
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop'); 
+            background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border-bottom: 5px solid var(--red);
+        }
+        .hero h1 { font-family: 'Amiri', serif; font-size: 4rem; color: var(--gold); }
+
+        .section-padding { padding: 60px 8%; }
+        .category-title { font-family: 'Amiri', serif; font-size: 2.8rem; color: var(--red); border-right: 10px solid var(--gold); padding-right: 20px; margin-bottom: 40px; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .item { background: var(--card); padding: 25px; border-radius: 12px; border: 1px solid #222; position: relative; }
+        .item h3 { color: var(--gold); font-size: 1.4rem; margin-bottom: 10px; }
+        .item p { font-size: 0.9rem; color: #999; margin-bottom: 15px; line-height: 1.6; }
+        .price { font-weight: 900; color: #fff; font-size: 1.2rem; border-top: 1px solid #333; padding-top: 15px; display: block; }
+
+        footer { background: #000; padding: 60px 5%; text-align: center; border-top: 3px solid var(--red); }
+        .phones a { color: var(--gold); font-size: 1.5rem; text-decoration: none; font-weight: bold; margin: 0 15px; display: inline-block; }
+
+        .wa-float { position: fixed; bottom: 30px; left: 30px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 30px; z-index: 2000; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">حاتي الماحي</div>
+        <div class="nav-links">
+            <a href="#special">أحسن الأطباق</a>
+            <a href="#offers">الصواني</a>
+            <a href="#grills">المشويات</a>
+            <a href="#meals">الوجبات</a>
+            <a href="#dessert">الحلويات</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>حاتي الماحي</h1>
+        <p>أصل المشويات في العبور - سنتر الحجاز</p>
+    </section>
+
+    <section id="special" class="section-padding reveal">
+        <h2 class="category-title">أحسن الأطباق</h2>
+        <div class="grid">
+            <div class="item"><h3>كفتة كندوز</h3><p>كفتة بلدي مشوية على الفحم</p><span class="price">85 - 320 جنيه</span></div>
+            <div class="item"><h3>نصف فرخة مشوية</h3><p>تقدم مع الأرز والسلطات</p><span class="price">120 جنيه</span></div>
+        </div>
+    </section>
+
+    <section id="offers" class="section-padding reveal">
+        <h2 class="category-title">العروض والصواني</h2>
+        <div class="grid">
+            <div class="item" style="border: 2px solid var(--gold);">
+                <h3>صينية أحلي عيلة</h3>
+                <p>1/4 كباب، 1/4 كفتة ضانى، 1/4 كفتة كندوز، 1/3 ريش، طرب، ممبار، شيش، فرخة شيش، 2 حواوشى</p>
+                <span class="price">1450 جنيه</span>
+            </div>
+            <div class="item">
+                <h3>صينية الماحي</h3>
+                <p>1/4 كباب، 1/2 كفتة، كبد وكلاوي، شيش، ممبار، طرب وفرخة شيش</p>
+                <span class="price">870 جنيه</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="grills" class="section-padding reveal">
+        <h2 class="category-title">المشويات (بالكيلو)</h2>
+        <div class="grid">
+            <div class="item"><h3>ريش ضانى</h3><span class="price">680 جنيه</span></div>
+            <div class="item"><h3>كباب ضانى</h3><span class="price">650 جنيه</span></div>
+            <div class="item"><h3>طرب ضانى</h3><span class="price">540 جنيه</span></div>
+        </div>
+    </section>
+
+    <section id="dessert" class="section-padding reveal">
+        <h2 class="category-title">الحلويات والمشروبات</h2>
+        <div class="grid">
+            <div class="item"><h3>كنافة نوتيلا</h3><span class="price">45 جنيه</span></div>
+            <div class="item"><h3>لتر بيبسي</h3><span class="price">17 جنيه</span></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="phones">
+            <a href="tel:01101010260">01101010260</a>
+            <a href="tel:01111005331">01111005331</a>
+            <a href="tel:01225757643">01225757643</a>
+        </div>
+        <p style="margin-top:20px; opacity:0.6">تصميم يوسف طلال © 2026</p>
+    </footer>
+
+    <a href="https://wa.me/201101010260" class="wa-float"><i class="fab fa-whatsapp"></i></a>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) { reveals[i].classList.add("active"); }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>
